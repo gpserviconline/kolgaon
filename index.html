@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="mr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ग्रामपंचायत कार्यालय कोळगाव | ता. शेवगाव, जि. अहिल्यानगर</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        marathi: ['"Noto Sans Devanagari"', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: '#FAF7F2',
+                        emerald: {
+                            700: '#047857',
+                            800: '#065F46',
+                            900: '#064E3B',
+                            950: '#022C22',
+                        },
+                        terracotta: '#C2410C',
+                        saffron: '#D97706',
+                        warmSand: '#F2ECE1',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background-color: #FAF7F2;
+            color: #1F2937;
+        }
+        .bento-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .bento-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 28px -10px rgba(6, 78, 59, 0.14);
+        }
+        .glass-header {
+            background: rgba(250, 247, 242, 0.92);
+            backdrop-filter: blur(12px);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F2ECE1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #064E3B;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-slate-800 antialiased selection:bg-emerald-900 selection:text-white">
+
+    <!-- Top Official Ribbon -->
+    <div class="bg-emerald-950 text-emerald-50 text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <i data-lucide="landmark" class="w-4 h-4 text-amber-400"></i>
+                <span class="font-medium">शासकीय अधिकृत पोर्टल • ग्रामविकास व पंचायत राज विभाग, महाराष्ट्र शासन</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="hidden sm:inline text-emerald-200">पिनकोड: ४१४५०२</span>
+                <a href="mailto:gpkolgaon1956@gmail.com" class="flex items-center gap-1.5 hover:text-amber-300 transition font-medium">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-amber-400"></i>
+                    <span>gpkolgaon1956@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header class="sticky top-0 z-40 glass-header border-b border-emerald-900/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo / Brand -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-900 to-emerald-950 text-amber-400 flex items-center justify-center shadow-md group-hover:scale-105 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7">
+                            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-lg sm:text-xl font-extrabold text-emerald-950 leading-tight">ग्रामपंचायत कार्यालय कोळगाव</h1>
+                        <p class="text-xs sm:text-sm text-terracotta font-semibold">ता. शेवगाव, जि. अहिल्यानगर • ४१४५०२</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold text-slate-700">
+                    <a href="#stats" class="px-3 py-2 rounded-xl hover:bg-emerald-900/5 hover:text-emerald-900 transition">आकडेवारी</a>
+                    <a href="#geo" class="px-3 py-2 rounded-xl hover:bg-emerald-900/5 hover:text-emerald-900 transition">भूगोल व शेती</a>
+                    <a href="#education" class="px-3 py-2 rounded-xl hover:bg-emerald-900/5 hover:text-emerald-900 transition">शिक्षण व अंगणवाडी</a>
+                    <a href="#staff" class="px-3 py-2 rounded-xl hover:bg-emerald-900/5 hover:text-emerald-900 transition">अधिकारी व कर्मचारी</a>
+                    <a href="#services" class="px-3 py-2 rounded-xl hover:bg-emerald-900/5 hover:text-emerald-900 transition">नागरिक सेवा</a>
+                    <a href="#schemes" class="px-3 py-2 rounded-xl hover:bg-emerald-900/5 hover:text-emerald-900 transition">योजना</a>
+                    <a href="#grievance" class="ml-2 px-4 py-2.5 rounded-xl bg-terracotta text-white hover:bg-saffron shadow-sm transition flex items-center gap-1.5">
+                        <i data-lucide="message-square-plus" class="w-4 h-4"></i>
+                        तक्रार नोंदणी
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-xl bg-warmSand text-emerald-900 hover:bg-emerald-900/10 transition" aria-label="मेनू उघडा">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-emerald-900/10 bg-ivory px-4 pb-4 pt-2 shadow-lg">
+            <div class="grid grid-cols-2 gap-2 text-sm font-semibold">
+                <a href="#stats" class="mobile-link p-3 rounded-xl bg-warmSand text-emerald-950">मुख्य आकडेवारी</a>
+                <a href="#geo" class="mobile-link p-3 rounded-xl bg-warmSand text-emerald-950">भूगोल व शेती</a>
+                <a href="#education" class="mobile-link p-3 rounded-xl bg-warmSand text-emerald-950">शिक्षण व अंगणवाडी</a>
+                <a href="#staff" class="mobile-link p-3 rounded-xl bg-warmSand text-emerald-950">अधिकारी व कर्मचारी</a>
+                <a href="#services" class="mobile-link p-3 rounded-xl bg-warmSand text-emerald-950">नागरिक सेवा</a>
+                <a href="#schemes" class="mobile-link p-3 rounded-xl bg-warmSand text-emerald-950">शासकीय योजना</a>
+                <a href="#grievance" class="mobile-link col-span-2 p-3 rounded-xl bg-terracotta text-white text-center">ऑनलाईन तक्रार व सूचना नोंदणी</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main id="home" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-16">
+
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-700 rounded-3xl p-7 sm:p-11 text-white relative overflow-hidden shadow-xl">
+            <div class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-amber-400/15 blur-3xl pointer-events-none"></div>
+            <div class="absolute right-10 bottom-6 opacity-10 pointer-events-none hidden md:block">
+                <i data-lucide="building-2" class="w-48 h-48"></i>
+            </div>
+
+            <div class="relative z-10 max-w-3xl">
+                <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-semibold mb-5">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                    <span>तालुका शेवगाव, जिल्हा अहिल्यानगर • पिनकोड: ४१४५०२</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">
+                    ग्रामपंचायत कार्यालय <span class="text-amber-300">कोळगाव</span>
+                </h2>
+                <p class="text-emerald-100 text-sm sm:text-base leading-relaxed mb-2">
+                    अधिकृत ईमेल: <a href="mailto:gpkolgaon1956@gmail.com" class="underline hover:text-amber-300 font-semibold">gpkolgaon1956@gmail.com</a>
+                </p>
+                <p class="text-emerald-100/90 text-sm sm:text-base leading-relaxed mb-8">
+                    पारदर्शक प्रशासन, समृद्ध ग्रामविकास आणि नागरिकांसाठी तत्पर शासकीय सेवांचे डिजिटल माहिती केंद्र.
+                </p>
+
+                <!-- Quick Action Buttons -->
+                <div class="flex flex-wrap gap-3">
+                    <a href="#services" class="px-6 py-3 rounded-2xl bg-saffron hover:bg-amber-500 text-white font-bold text-sm transition shadow-md flex items-center gap-2">
+                        <i data-lucide="file-text" class="w-4 h-4"></i> नागरिक सेवा
+                    </a>
+                    <a href="#grievance" class="px-6 py-3 rounded-2xl bg-terracotta hover:bg-orange-700 text-white font-bold text-sm transition shadow-md flex items-center gap-2">
+                        <i data-lucide="message-square-plus" class="w-4 h-4"></i> तक्रार नोंदणी
+                    </a>
+                    <a href="#staff" class="px-6 py-3 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm backdrop-blur-sm border border-white/25 transition flex items-center gap-2">
+                        <i data-lucide="users" class="w-4 h-4"></i> अधिकारी व कर्मचारी
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. गावाची मुख्य आकडेवारी (Census 2011 - Bento Grid Stats) -->
+        <section id="stats" class="scroll-mt-24">
+            <div class="mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-terracotta">जनगणना २०११ प्रमाणे</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">गावाची मुख्य आकडेवारी</h3>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Population Card -->
+                <div class="lg:col-span-2 bg-white rounded-3xl p-6 sm:p-7 border border-emerald-900/10 bento-card shadow-sm flex flex-col justify-between">
+                    <div class="flex items-center justify-between">
+                        <span class="p-3 rounded-2xl bg-emerald-100 text-emerald-900">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </span>
+                        <span class="text-xs font-bold px-3 py-1 rounded-full bg-warmSand text-emerald-900">सन २०११ जनगणना</span>
+                    </div>
+                    <div class="my-4">
+                        <p class="text-sm font-medium text-slate-500">एकूण लोकसंख्या</p>
+                        <p class="text-4xl sm:text-5xl font-extrabold text-emerald-950 mt-1">१,०६२</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 pt-4 border-t border-slate-100">
+                        <div class="bg-warmSand/70 rounded-2xl p-3.5">
+                            <p class="text-xs text-slate-600 font-medium">पुरुष लोकसंख्या</p>
+                            <p class="text-2xl font-extrabold text-emerald-900">५४७</p>
+                        </div>
+                        <div class="bg-warmSand/70 rounded-2xl p-3.5">
+                            <p class="text-xs text-slate-600 font-medium">स्त्री लोकसंख्या</p>
+                            <p class="text-2xl font-extrabold text-terracotta">५१५</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Households Card -->
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm flex flex-col justify-between">
+                    <div class="flex items-center justify-between">
+                        <span class="p-3 rounded-2xl bg-amber-100 text-saffron">
+                            <i data-lucide="home" class="w-6 h-6"></i>
+                        </span>
+                        <span class="text-xs font-bold text-slate-400">निवास</span>
+                    </div>
+                    <div class="mt-6">
+                        <p class="text-sm font-medium text-slate-500">एकूण कुटुंब संख्या</p>
+                        <p class="text-4xl font-extrabold text-emerald-950 mt-1">२२६</p>
+                        <p class="text-xs text-slate-500 mt-2">कोळगाव ग्रामपंचायत कार्यक्षेत्रातील एकूण कुटुंबे</p>
+                    </div>
+                </div>
+
+                <!-- Total Area Card -->
+                <div class="bg-warmSand rounded-3xl p-6 border border-amber-900/10 bento-card flex flex-col justify-between">
+                    <div class="flex items-center justify-between">
+                        <span class="p-3 rounded-2xl bg-emerald-900/10 text-emerald-900">
+                            <i data-lucide="map" class="w-6 h-6"></i>
+                        </span>
+                        <span class="text-xs font-bold text-emerald-900">क्षेत्रफळ</span>
+                    </div>
+                    <div class="mt-6">
+                        <p class="text-sm font-medium text-slate-600">गावाचे एकूण क्षेत्रफळ</p>
+                        <p class="text-3xl font-extrabold text-emerald-950 mt-1">सुमारे ६२८</p>
+                        <p class="text-base font-bold text-terracotta">हेक्टर</p>
+                    </div>
+                </div>
+
+                <!-- Literacy Rate Comparison Card -->
+                <div class="lg:col-span-2 bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-3">
+                            <span class="p-2.5 rounded-xl bg-emerald-100 text-emerald-900">
+                                <i data-lucide="book-open" class="w-5 h-5"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-emerald-950 text-base">साक्षरता दर तुलना</h4>
+                                <p class="text-xs text-slate-500">तालुका व जिल्हा तुलनेत</p>
+                            </div>
+                        </div>
+                        <span class="text-2xl font-extrabold text-emerald-900">७१.३%</span>
+                    </div>
+                    <div class="space-y-3 text-xs font-semibold">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-emerald-950">कोळगाव ग्रामपंचायत</span>
+                                <span class="text-terracotta">७१.३%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-warmSand rounded-full overflow-hidden">
+                                <div class="h-full bg-terracotta rounded-full" style="width: 71.3%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-slate-600">शेवगाव तालुका</span>
+                                <span class="text-saffron">७३.९%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-warmSand rounded-full overflow-hidden">
+                                <div class="h-full bg-saffron rounded-full" style="width: 73.9%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-slate-600">अहिल्यानगर जिल्हा</span>
+                                <span class="text-emerald-800">७६.९%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-warmSand rounded-full overflow-hidden">
+                                <div class="h-full bg-emerald-700 rounded-full" style="width: 76.9%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sex Ratio Card -->
+                <div class="lg:col-span-2 bg-gradient-to-br from-terracotta to-orange-700 text-white rounded-3xl p-6 bento-card shadow-sm flex flex-col justify-between">
+                    <div class="flex items-center justify-between">
+                        <span class="p-3 rounded-2xl bg-white/15">
+                            <i data-lucide="scale" class="w-6 h-6"></i>
+                        </span>
+                        <span class="text-xs font-bold px-3 py-1 rounded-full bg-white/20">लिंग गुणोत्तर</span>
+                    </div>
+                    <div class="mt-5">
+                        <p class="text-sm text-orange-100 font-medium">प्रति १,००० पुरुषांमागे स्त्रियांचे प्रमाण</p>
+                        <p class="text-4xl sm:text-5xl font-extrabold mt-1">९४१ <span class="text-xl font-bold text-amber-200">स्त्रिया</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. भूगोल, शेती व पायाभूत सुविधा -->
+        <section id="geo" class="scroll-mt-24">
+            <div class="mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">भौगोलिक व कृषी माहिती</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">भूगोल, शेती व पायाभूत सुविधा</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Land Use Visual Card -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-7 border border-emerald-900/10 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="p-2.5 rounded-xl bg-emerald-100 text-emerald-900">
+                                <i data-lucide="pie-chart" class="w-5 h-5"></i>
+                            </span>
+                            <h4 class="font-bold text-lg text-emerald-950">जमीन वापर (एकूण ६२८ हेक्टर)</h4>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            एकूण ६२८ हेक्टरपैकी सुमारे <strong>५२६ हेक्टर (८३.८%)</strong> क्षेत्र लागवडीखाली आहे; उर्वरित <strong>१०२ हेक्टर (१६.२%)</strong> भागात पडीक/लागवडीयोग्य नसलेली जमीन, बिगरशेती वापर व अल्प वनक्षेत्र येते.
+                        </p>
+                    </div>
+
+                    <!-- Sleek Visual Bar -->
+                    <div>
+                        <div class="w-full h-5 rounded-full overflow-hidden flex shadow-inner mb-3">
+                            <div class="bg-emerald-700 h-full" style="width: 83.8%" title="लागवडीखालील क्षेत्र: ८३.८%"></div>
+                            <div class="bg-saffron h-full" style="width: 16.2%" title="इतर क्षेत्र: १६.२%"></div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3 text-xs font-semibold">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3 h-3 rounded-full bg-emerald-700 shrink-0"></span>
+                                <span>लागवडीखाली: ५२६ हे. (८३.८%)</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="w-3 h-3 rounded-full bg-saffron shrink-0"></span>
+                                <span>इतर / पडीक: १६.२%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Crops Card -->
+                <div class="lg:col-span-3 bg-warmSand rounded-3xl p-6 border border-amber-900/10 bento-card flex flex-col justify-between">
+                    <div>
+                        <span class="w-12 h-12 rounded-2xl bg-emerald-900 text-amber-300 flex items-center justify-center mb-4">
+                            <i data-lucide="sprout" class="w-6 h-6"></i>
+                        </span>
+                        <h4 class="font-bold text-lg text-emerald-950 mb-2">प्रमुख पिके</h4>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            शेवगाव तालुक्याची प्रमुख ओळख असणारी <strong>ऊस आणि कापूस</strong> ही येथील प्रमुख नगदी पिके आहेत.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-5">
+                        <span class="px-3 py-1 rounded-full bg-emerald-900/10 text-emerald-950 text-xs font-bold">ऊस उत्पादन</span>
+                        <span class="px-3 py-1 rounded-full bg-terracotta/15 text-terracotta text-xs font-bold">कापूस उत्पादन</span>
+                    </div>
+                </div>
+
+                <!-- Connectivity Card -->
+                <div class="lg:col-span-4 bg-white rounded-3xl p-6 border border-emerald-900/10 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="p-2.5 rounded-xl bg-sky-100 text-sky-800">
+                                <i data-lucide="bus" class="w-5 h-5"></i>
+                            </span>
+                            <h4 class="font-bold text-lg text-emerald-950">दळणवळण व सुविधा</h4>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-700">
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-700 mt-0.5 shrink-0"></i>
+                                <span>गावात नियमित <strong>एसटी बस सुविधा</strong> उपलब्ध आहे.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-700 mt-0.5 shrink-0"></i>
+                                <span>गावात <strong>सब पोस्ट ऑफिस</strong> सुविधा कार्यरत आहे.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="info" class="w-4 h-4 text-saffron mt-0.5 shrink-0"></i>
+                                <span>गावात थेट रेल्वे स्थानक किंवा राष्ट्रीय महामार्ग नाही.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-emerald-950">
+                        <span>अहिल्यानगर शहरापासून अंतर:</span>
+                        <span class="px-3 py-1 rounded-full bg-warmSand text-terracotta">सुमारे ७८ किमी</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. शिक्षण व अंगणवाडी -->
+        <section id="education" class="scroll-mt-24">
+            <div class="mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-terracotta">शिक्षण व बालविकास</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">शिक्षण व अंगणवाडी केंद्रे</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Primary School -->
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-bold mb-4">
+                            <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> प्राथमिक शाळा
+                        </span>
+                        <h4 class="text-lg font-extrabold text-emerald-950 mb-4">जिल्हा परिषद प्राथमिक शाळा कोळगाव</h4>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 text-center pt-4 border-t border-slate-100">
+                        <div class="bg-warmSand rounded-2xl p-3">
+                            <p class="text-[11px] text-slate-600 font-semibold">मुले</p>
+                            <p class="text-xl font-extrabold text-emerald-950">२३</p>
+                        </div>
+                        <div class="bg-warmSand rounded-2xl p-3">
+                            <p class="text-[11px] text-slate-600 font-semibold">मुली</p>
+                            <p class="text-xl font-extrabold text-terracotta">३५</p>
+                        </div>
+                        <div class="bg-emerald-900 text-white rounded-2xl p-3">
+                            <p class="text-[11px] text-emerald-200 font-semibold">एकूण*</p>
+                            <p class="text-xl font-extrabold">४८</p>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-500 mt-2.5">*नोंदणीकृत आकडेवारीप्रमाणे एकूण विद्यार्थी संख्या ४८.</p>
+                </div>
+
+                <!-- Anganwadi Gaothan -->
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-saffron text-xs font-bold mb-4">
+                            <i data-lucide="baby" class="w-3.5 h-3.5"></i> अंगणवाडी केंद्र
+                        </span>
+                        <h4 class="text-lg font-extrabold text-emerald-950 mb-4">अंगणवाडी गावठाण</h4>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 text-center pt-4 border-t border-slate-100">
+                        <div class="bg-warmSand rounded-2xl p-3">
+                            <p class="text-[11px] text-slate-600 font-semibold">मुले</p>
+                            <p class="text-xl font-extrabold text-emerald-950">१५</p>
+                        </div>
+                        <div class="bg-warmSand rounded-2xl p-3">
+                            <p class="text-[11px] text-slate-600 font-semibold">मुली</p>
+                            <p class="text-xl font-extrabold text-terracotta">१८</p>
+                        </div>
+                        <div class="bg-saffron text-white rounded-2xl p-3">
+                            <p class="text-[11px] text-amber-100 font-semibold">एकूण</p>
+                            <p class="text-xl font-extrabold">३३</p>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-500 mt-2.5">गावठाण परिसरातील पूर्व-प्राथमिक बालक केंद्र.</p>
+                </div>
+
+                <!-- Anganwadi Zirpe Vasti -->
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-saffron text-xs font-bold mb-4">
+                            <i data-lucide="baby" class="w-3.5 h-3.5"></i> अंगणवाडी केंद्र
+                        </span>
+                        <h4 class="text-lg font-extrabold text-emerald-950 mb-4">अंगणवाडी झिरपे वस्ती कोळगाव</h4>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 text-center pt-4 border-t border-slate-100">
+                        <div class="bg-warmSand rounded-2xl p-3">
+                            <p class="text-[11px] text-slate-600 font-semibold">मुले</p>
+                            <p class="text-xl font-extrabold text-emerald-950">१३</p>
+                        </div>
+                        <div class="bg-warmSand rounded-2xl p-3">
+                            <p class="text-[11px] text-slate-600 font-semibold">मुली</p>
+                            <p class="text-xl font-extrabold text-terracotta">५</p>
+                        </div>
+                        <div class="bg-saffron text-white rounded-2xl p-3">
+                            <p class="text-[11px] text-amber-100 font-semibold">एकूण</p>
+                            <p class="text-xl font-extrabold">१८</p>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-500 mt-2.5">झिरपे वस्ती परिसरातील पूर्व-प्राथमिक बालक केंद्र.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ग्रामपंचायत पदाधिकारी व कर्मचारी -->
+        <section id="staff" class="scroll-mt-24">
+            <div class="mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-terracotta">संपर्क निर्देशिका</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">ग्रामपंचायत पदाधिकारी व कर्मचारी</h3>
+            </div>
+            <div id="staffGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- 6. नागरिक सेवा (Searchable Cards with Modal) -->
+        <section id="services" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-emerald-900/10 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">ई-सेवा सुविधा</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">नागरिक सेवा व आवश्यक कागदपत्रे</h3>
+                    </div>
+                    <div class="relative w-full md:w-80">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+                        <input id="serviceSearch" type="text" placeholder="सेवा शोधा (उदा. जन्म, मृत्यू, नळ, विवाह)..."
+                            class="w-full pl-11 pr-4 py-3 rounded-2xl bg-warmSand/70 border border-emerald-900/10 focus:outline-none focus:ring-2 focus:ring-emerald-700 text-sm">
+                    </div>
+                </div>
+                <div id="servicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Populated by JS -->
+                </div>
+                <p id="noServiceMsg" class="hidden text-center text-slate-500 py-8 text-sm">कोणतीही सेवा सापडली नाही. कृपया वेगळा शब्द शोधा.</p>
+            </div>
+        </section>
+
+        <!-- 7. शासकीय योजना -->
+        <section id="schemes" class="scroll-mt-24">
+            <div class="mb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">ग्रामविकास उपक्रम</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">प्रमुख शासकीय योजना</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm">
+                    <span class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center mb-4">
+                        <i data-lucide="home" class="w-5 h-5"></i>
+                    </span>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-1.5">प्रधानमंत्री आवास योजना (ग्रामीण)</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">पात्र बेघर व कच्च्या घरातील कुटुंबांना पक्के घर बांधकामासाठी शासकीय आर्थिक अनुदान.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm">
+                    <span class="w-11 h-11 rounded-2xl bg-amber-100 text-saffron flex items-center justify-center mb-4">
+                        <i data-lucide="hammer" class="w-5 h-5"></i>
+                    </span>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-1.5">महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजना (मनरेगा)</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">वर्षातून १०० दिवसांचा खात्रीशीर रोजगार, सिंचन विहिरी, रस्ते व शेततळे विकास कामे.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm">
+                    <span class="w-11 h-11 rounded-2xl bg-sky-100 text-sky-800 flex items-center justify-center mb-4">
+                        <i data-lucide="droplet" class="w-5 h-5"></i>
+                    </span>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-1.5">जलजीवन मिशन</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">प्रत्येक घराला वैयक्तिक नळ जोडणीद्वारे स्वच्छ व पुरेसे पिण्याचे पाणी पुरवठा.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm">
+                    <span class="w-11 h-11 rounded-2xl bg-terracotta/15 text-terracotta flex items-center justify-center mb-4">
+                        <i data-lucide="coins" class="w-5 h-5"></i>
+                    </span>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-1.5">१५ वा / १६ वा वित्त आयोग कामे</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">गावातील अंतर्गत रस्ते, गटार व्यवस्था, पथदिवे व सार्वजनिक आरोग्य सुविधांची कामे.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm sm:col-span-2 lg:col-span-2 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <span class="w-12 h-12 rounded-2xl bg-emerald-900 text-amber-300 flex items-center justify-center shrink-0">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </span>
+                    <div>
+                        <h4 class="font-bold text-lg text-emerald-950 mb-1">स्वच्छ भारत मिशन (ग्रामीण)</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">गावाची स्वच्छता, कचरा संकलन व वर्गीकरण, सांडपाणी व्यवस्थापन आणि हागणदारीमुक्त अधिक (ODF+) दर्जा टिकवून ठेवणे.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. ऑनलाईन तक्रार व सूचना नोंदणी फॉर्म -->
+        <section id="grievance" class="scroll-mt-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                <!-- Form -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-emerald-900/10 shadow-sm">
+                    <div class="mb-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">ई-तक्रार निवारण कक्ष</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">ऑनलाईन तक्रार व सूचना नोंदणी</h3>
+                        <p class="text-sm text-slate-600 mt-1">आपली तक्रार किंवा सूचना येथे नोंदवा. आपल्याला त्वरित <strong>KLG-2026-XXX</strong> टोकन क्रमांक प्राप्त होईल.</p>
+                    </div>
+
+                    <form id="grievanceForm" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1.5">पूर्ण नाव *</label>
+                                <input id="gName" type="text" required placeholder="उदा. राजेश पाटील"
+                                    class="w-full px-4 py-3 rounded-2xl bg-warmSand/60 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-700 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1.5">मोबाईल क्रमांक *</label>
+                                <input id="gPhone" type="tel" required pattern="[0-9]{10}" placeholder="१० अंकी मोबाईल नंबर"
+                                    class="w-full px-4 py-3 rounded-2xl bg-warmSand/60 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-700 text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1.5">विभाग *</label>
+                            <select id="gDept" required
+                                class="w-full px-4 py-3 rounded-2xl bg-warmSand/60 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-700 text-sm">
+                                <option value="">विभाग निवडा...</option>
+                                <option value="पाणी पुरवठा">पाणी पुरवठा</option>
+                                <option value="रस्ते">रस्ते</option>
+                                <option value="वीज">वीज</option>
+                                <option value="स्वच्छता">स्वच्छता</option>
+                                <option value="इतर">इतर</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1.5">तक्रारीचा तपशील *</label>
+                            <textarea id="gDetails" rows="4" required placeholder="आपली तक्रार किंवा सूचना स्पष्ट शब्दात लिहा..."
+                                class="w-full px-4 py-3 rounded-2xl bg-warmSand/60 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-700 text-sm"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-4 h-4 text-amber-300"></i> तक्रार नोंदवा व टोकन मिळवा
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Submitted Tokens List -->
+                <div class="lg:col-span-5 bg-warmSand rounded-3xl p-6 sm:p-8 border border-amber-900/10">
+                    <div class="flex items-center justify-between mb-4">
+                        <h4 class="font-bold text-lg text-emerald-950 flex items-center gap-2">
+                            <i data-lucide="ticket" class="w-5 h-5 text-terracotta"></i>
+                            नोंदवलेले अलीकडील टोकन
+                        </h4>
+                        <span id="grievanceCount" class="text-xs font-bold px-2.5 py-1 rounded-full bg-white text-emerald-900">0</span>
+                    </div>
+                    <p class="text-xs text-slate-600 mb-4">स्थानिक ब्राउझरमध्ये (LocalStorage) जतन केलेल्या तक्रारी:</p>
+                    <div id="grievanceList" class="space-y-3 max-h-96 overflow-y-auto pr-1">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="bg-emerald-950 text-emerald-100 mt-16 border-t-4 border-saffron">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-3">ग्रामपंचायत कार्यालय कोळगाव</h4>
+                    <p class="text-sm text-emerald-200 leading-relaxed">
+                        ता. शेवगाव, जि. अहिल्यानगर - ४१४५०२<br>
+                        महाराष्ट्र शासनाच्या ग्रामविकास धोरणांनुसार समर्पित अधिकृत वेब पोर्टल.
+                    </p>
+                </div>
+                <div>
+                    <h5 class="font-bold text-amber-400 mb-3">महत्त्वाचे विभाग</h5>
+                    <ul class="space-y-2 text-sm text-emerald-100">
+                        <li><a href="#stats" class="hover:text-white transition">• गावाची मुख्य आकडेवारी (२०११)</a></li>
+                        <li><a href="#geo" class="hover:text-white transition">• भूगोल, शेती व सुविधा</a></li>
+                        <li><a href="#education" class="hover:text-white transition">• शिक्षण व अंगणवाडी</a></li>
+                        <li><a href="#staff" class="hover:text-white transition">• पदाधिकारी व कर्मचारी</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-amber-400 mb-3">अधिकृत संपर्क</h5>
+                    <p class="text-sm flex items-center gap-2 mb-2">
+                        <i data-lucide="mail" class="w-4 h-4 text-amber-400"></i>
+                        <a href="mailto:gpkolgaon1956@gmail.com" class="hover:underline font-medium">gpkolgaon1956@gmail.com</a>
+                    </p>
+                    <p class="text-sm flex items-start gap-2">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-amber-400 mt-0.5 shrink-0"></i>
+                        <span>ग्रामपंचायत कार्यालय कोळगाव, ता. शेवगाव, जि. अहिल्यानगर - ४१४५०२</span>
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-emerald-900 mt-8 pt-6 text-center text-xs text-emerald-300">
+                © २०२६ ग्रामपंचायत कार्यालय कोळगाव. सर्व हक्क राखीव.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal: Citizen Service Details -->
+    <div id="serviceModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-emerald-900/10 relative">
+            <button id="closeServiceModal" class="absolute right-4 top-4 p-2 rounded-xl bg-warmSand text-slate-600 hover:text-slate-900">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center">
+                    <i data-lucide="file-check" class="w-5 h-5"></i>
+                </div>
+                <h4 id="modalServiceTitle" class="text-xl font-bold text-emerald-950 pr-6"></h4>
+            </div>
+            <p id="modalServiceDesc" class="text-sm text-slate-600 mb-4"></p>
+            <div class="bg-warmSand rounded-2xl p-4 mb-4">
+                <p class="text-xs font-bold uppercase text-terracotta mb-2">आवश्यक कागदपत्रे:</p>
+                <ul id="modalServiceDocs" class="space-y-1.5 text-sm text-slate-800 list-disc list-inside"></ul>
+            </div>
+            <p id="modalServiceProcess" class="text-xs text-emerald-900 bg-emerald-50 p-3 rounded-xl mb-5 font-medium"></p>
+            <button id="okServiceModal" class="w-full py-3 rounded-2xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm transition">
+                ठीक आहे
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal: Token Confirmation -->
+    <div id="tokenModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-7 text-center shadow-2xl">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-800 mx-auto flex items-center justify-center mb-4">
+                <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+            </div>
+            <h4 class="text-2xl font-extrabold text-emerald-950 mb-1">तक्रार यशस्वीरीत्या नोंदवली!</h4>
+            <p class="text-sm text-slate-600 mb-4">कृपया आपला संदर्भ टोकन क्रमांक जतन करून ठेवा:</p>
+            <div class="bg-warmSand border-2 border-dashed border-terracotta/50 rounded-2xl py-4 px-5 mb-5">
+                <p id="generatedToken" class="text-2xl font-extrabold tracking-wider text-terracotta">KLG-2026-001</p>
+            </div>
+            <button id="closeTokenModal" class="w-full py-3 rounded-2xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm transition">
+                बंद करा
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript Logic & Exact Data -->
+    <script>
+        // Exact Staff Data
+        const staffData = [
+            { role: 'प्रशासक', name: 'श्री राम काशिनाथ राजळे', phone: null, badge: 'bg-terracotta text-white' },
+            { role: 'ग्रामपंचायत अधिकारी', name: 'श्री कपिले आसाराम मोहन', phone: '9423467835', displayPhone: '९४२३४६७८३५', badge: 'bg-emerald-900 text-white' },
+            { role: 'संगणक परिचालक', name: 'श्री सुरेश अशोक महाडिक', phone: '8605919862', displayPhone: '८६०५९१९८६२', badge: 'bg-saffron text-white' },
+            { role: 'पाणी पुरवठा कर्मचारी', name: 'श्री नामदेव आत्माराम झीरपे', phone: '9970891500', displayPhone: '९९७०८९१५००', badge: 'bg-sky-700 text-white' },
+            { role: 'शिपाई', name: 'श्री बाळासाहेब तबाजी खंडागळे', phone: '9689010355', displayPhone: '९६८९०१०३५५', badge: 'bg-slate-700 text-white' }
+        ];
+
+        // Citizen Services Data
+        const servicesData = [
+            {
+                title: 'जन्म प्रमाणपत्र',
+                icon: 'baby',
+                desc: 'नवीन जन्माची ग्रामपंचायत दप्तरी अधिकृत नोंद करून प्रमाणपत्र मिळवा.',
+                docs: ['दवाखान्याचा दाखला / डिस्चार्ज कार्ड', 'आई-वडिलांचे आधार कार्ड', 'रेशन कार्ड प्रत', 'घरपट्टी पावती'],
+                process: 'प्रक्रिया: आवश्यक कागदपत्रांसह ग्रामपंचायत कार्यालयात किंवा आपले सरकार सेवा केंद्रात अर्ज सादर करावा.'
+            },
+            {
+                title: 'मृत्यू प्रमाणपत्र',
+                icon: 'file-warning',
+                desc: 'मृत्यूची अधिकृत नोंद करून प्रमाणपत्र प्राप्त करण्याची सुविधा.',
+                docs: ['डॉक्टरांचा मृत्यू दाखला / स्मशानभूमी पावती', 'मृत व्यक्तीचे आधार कार्ड', 'अर्जदाराचे आधार कार्ड', 'रेशन कार्ड प्रत'],
+                process: 'प्रक्रिया: घटनेपासून २१ दिवसांच्या आत विनामूल्य नोंदणी केली जाते.'
+            },
+            {
+                title: 'विवाह नोंदणी दाखला',
+                icon: 'heart-handshake',
+                desc: 'विवाहाची शासकीय नोंदणी करून अधिकृत प्रमाणपत्र मिळवा.',
+                docs: ['लग्नपत्रिका प्रत', 'वर व वधूचे आधार कार्ड व वयाचा पुरावा', '३ साक्षीदारांचे आधार कार्ड', '२ पासपोर्ट साईज फोटो'],
+                process: 'प्रक्रिया: वर, वधू व साक्षीदारांच्या स्वाक्षरीसह ग्रामपंचायत कार्यालयात अर्ज सादर करावा.'
+            },
+            {
+                title: 'रहिवासी दाखला',
+                icon: 'map-pin',
+                desc: 'कोळगावचे कायमस्वरूपी रहिवासी असल्याचे अधिकृत प्रमाणपत्र.',
+                docs: ['आधार कार्ड प्रत', 'रेशन कार्ड / मतदान ओळखपत्र', 'वीज बिल किंवा घरपट्टी पावती', 'पासपोर्ट साईज फोटो'],
+                process: 'प्रक्रिया: ग्रामपंचायत अधिकारी यांच्या पडताळणीनंतर दाखला वितरित केला जातो.'
+            },
+            {
+                title: '८-अ उतारा / घरपट्टी उतारा',
+                icon: 'file-text',
+                desc: 'मालमत्तेच्या नोंदीसाठी नमुना ८-अ चा अधिकृत उतारा.',
+                docs: ['चालू वर्षाची घरपट्टी भरल्याची पावती', 'अर्जदाराचे आधार कार्ड', 'मालमत्ता क्रमांक तपशील'],
+                process: 'प्रक्रिया: कर भरणा पूर्ण असल्यास त्वरित उतारा उपलब्ध करून दिला जातो.'
+            },
+            {
+                title: 'नळ जोडणी अर्ज',
+                icon: 'droplets',
+                desc: 'घरासाठी ग्रामपंचायतीमार्फत नवीन पाणी नळ कनेक्शन अर्ज.',
+                docs: ['नळ जोडणी विहित अर्ज', 'चालू वर्षाची घरपट्टी पावती', 'आधार कार्ड प्रत', 'नळ जोडणी शुल्क पावती'],
+                process: 'प्रक्रिया: पाणी पुरवठा कर्मचाऱ्यांकडून स्थळ पाहणी झाल्यानंतर जोडणी दिली जाते.'
+            },
+            {
+                title: 'बांधकाम परवाना',
+                icon: 'building-2',
+                desc: 'नवीन घर किंवा इतर बांधकामासाठी ग्रामपंचायत ना-हरकत परवाना.',
+                docs: ['जागेचा ७/१२ व ८-अ उतारा', 'बांधकाम नकाशा (ब्लूप्रिंट)', 'घरपट्टी थकबाकी नसल्याचा दाखला', 'आधार कार्ड प्रत'],
+                process: 'प्रक्रिया: ग्रामपंचायत समितीच्या मान्यतेनंतर बांधकाम परवाना दिला जातो.'
+            }
+        ];
+
+        // Render Staff Directory
+        const staffGrid = document.getElementById('staffGrid');
+        staffGrid.innerHTML = staffData.map(person => `
+            <div class="bg-white rounded-3xl p-6 border border-emerald-900/10 bento-card shadow-sm flex flex-col justify-between">
+                <div>
+                    <span class="inline-block text-xs font-bold px-3 py-1 rounded-full ${person.badge} mb-3">${person.role}</span>
+                    <h4 class="text-lg font-extrabold text-emerald-950">${person.name}</h4>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                    ${person.phone ? `
+                        <span class="text-sm font-bold text-slate-700 tracking-wide">${person.displayPhone}</span>
+                        <a href="tel:${person.phone}"
+                            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-900 hover:bg-terracotta text-white text-xs font-bold transition shadow-sm">
+                            <i data-lucide="phone-call" class="w-3.5 h-3.5"></i> कॉल करा
+                        </a>
+                    ` : `
+                        <span class="text-xs font-medium text-slate-500 flex items-center gap-1.5">
+                            <i data-lucide="building" class="w-3.5 h-3.5"></i> ग्रामपंचायत कार्यालय, कोळगाव
+                        </span>
+                    `}
+                </div>
+            </div>
+        `).join('');
+
+        // Render Services & Search
+        const servicesGrid = document.getElementById('servicesGrid');
+        const noServiceMsg = document.getElementById('noServiceMsg');
+
+        function renderServices(query = '') {
+            const filtered = servicesData.filter(s =>
+                s.title.toLowerCase().includes(query.toLowerCase()) ||
+                s.desc.toLowerCase().includes(query.toLowerCase())
+            );
+            if (filtered.length === 0) {
+                servicesGrid.innerHTML = '';
+                noServiceMsg.classList.remove('hidden');
+                return;
+            }
+            noServiceMsg.classList.add('hidden');
+            servicesGrid.innerHTML = filtered.map(s => `
+                <button onclick="openServiceModal('${s.title}')"
+                    class="text-left p-5 rounded-2xl bg-warmSand/50 hover:bg-warmSand border border-emerald-900/10 hover:border-emerald-700/30 transition group">
+                    <div class="flex items-start justify-between mb-3">
+                        <span class="p-2.5 rounded-xl bg-white text-emerald-900 shadow-sm group-hover:bg-emerald-900 group-hover:text-white transition">
+                            <i data-lucide="${s.icon}" class="w-5 h-5"></i>
+                        </span>
+                        <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover:text-emerald-900 transition"></i>
+                    </div>
+                    <h4 class="font-bold text-emerald-950 text-base mb-1">${s.title}</h4>
+                    <p class="text-xs text-slate-600 line-clamp-2">${s.desc}</p>
+                </button>
+            `).join('');
+            lucide.createIcons();
+        }
+        renderServices();
+
+        document.getElementById('serviceSearch').addEventListener('input', (e) => {
+            renderServices(e.target.value.trim());
+        });
+
+        // Service Modal
+        const serviceModal = document.getElementById('serviceModal');
+        function openServiceModal(title) {
+            const item = servicesData.find(s => s.title === title);
+            if (!item) return;
+            document.getElementById('modalServiceTitle').textContent = item.title;
+            document.getElementById('modalServiceDesc').textContent = item.desc;
+            document.getElementById('modalServiceDocs').innerHTML = item.docs.map(d => `<li>${d}</li>`).join('');
+            document.getElementById('modalServiceProcess').textContent = item.process;
+            serviceModal.classList.remove('hidden');
+        }
+        const closeService = () => serviceModal.classList.add('hidden');
+        document.getElementById('closeServiceModal').addEventListener('click', closeService);
+        document.getElementById('okServiceModal').addEventListener('click', closeService);
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Grievance Form & LocalStorage Token Tracking (KLG-2026-XXX)
+        const STORAGE_KEY = 'kolgaon_gp_grievances';
+        const getGrievances = () => JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        const saveGrievances = (arr) => localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
+
+        function renderGrievances() {
+            const list = getGrievances();
+            document.getElementById('grievanceCount').textContent = list.length;
+            const container = document.getElementById('grievanceList');
+            if (list.length === 0) {
+                container.innerHTML = `<div class="bg-white/70 rounded-2xl p-5 text-center text-sm text-slate-500">अजून कोणतीही तक्रार नोंदवलेली नाही.</div>`;
+                return;
+            }
+            container.innerHTML = list.map(item => `
+                <div class="bg-white rounded-2xl p-4 border border-emerald-900/10 shadow-sm">
+                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                        <span class="text-xs font-extrabold text-terracotta bg-terracotta/10 px-2.5 py-0.5 rounded-lg">${item.token}</span>
+                        <span class="text-[11px] font-semibold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-full">नोंदवली गेली</span>
+                    </div>
+                    <p class="font-bold text-sm text-emerald-950">${item.dept}</p>
+                    <p class="text-xs text-slate-600 mt-1 line-clamp-2">${item.details}</p>
+                    <p class="text-[11px] text-slate-400 mt-2">${item.name} • ${item.date}</p>
+                </div>
+            `).join('');
+        }
+        renderGrievances();
+
+        const tokenModal = document.getElementById('tokenModal');
+        document.getElementById('closeTokenModal').addEventListener('click', () => tokenModal.classList.add('hidden'));
+
+        document.getElementById('grievanceForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const list = getGrievances();
+            const randNum = String(Math.floor(100 + Math.random() * 900));
+            const token = `KLG-2026-${randNum}`;
+            const now = new Date().toLocaleDateString('mr-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+
+            const entry = {
+                token,
+                name: document.getElementById('gName').value.trim(),
+                phone: document.getElementById('gPhone').value.trim(),
+                dept: document.getElementById('gDept').value,
+                details: document.getElementById('gDetails').value.trim(),
+                date: now
+            };
+
+            list.unshift(entry);
+            saveGrievances(list);
+            renderGrievances();
+
+            document.getElementById('generatedToken').textContent = token;
+            tokenModal.classList.remove('hidden');
+            e.target.reset();
+        });
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
